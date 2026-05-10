@@ -16,11 +16,9 @@
 ## 📦 Build
 
 ```bash
-# Compile
+# Compile and run
 make build
 
-# Run
-./msh
 ```
 
 <div align="center">
