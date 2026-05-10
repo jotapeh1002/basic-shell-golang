@@ -1,2 +1,2 @@
 build:
-	go build -o msh && msh
+	clear && go build -o msh && msh

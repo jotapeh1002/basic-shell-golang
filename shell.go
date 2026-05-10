@@ -46,7 +46,7 @@ func shellInit() {
 		green + "\n" +
 			green + "> VERSION:" + reset + " SHELL-V1\n" +
 			green + "> DESCRIPTION:" + reset + " Basic shell written in golang\n" +
-			green + "> DEVELOPER:" + reset + " www.github.com/jotapeh1002/shell-basic-go" + reset,
+			green + "> DEVELOPER:" + reset + " www.github.com/jotapeh1002/basic-shell-golang" + reset,
 		)
 	fmt.Println("\n> Type HELP to display the commands.\n")
 }
